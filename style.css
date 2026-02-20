@@ -1,0 +1,189 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+scroll-behavior:smooth;
+}
+
+body{
+background:black;
+color:white;
+}
+
+/* Header */
+header{
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:#111;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+nav a:hover{
+color:gold;
+}
+
+/* Sections */
+section{
+padding:70px 40px;
+text-align:center;
+}
+
+h2{
+color:gold;
+margin-bottom:20px;
+}
+
+/* HOME */
+.home{
+height:95vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+gap:20px;
+}
+
+.fade1{animation:fadeIn 1s;}
+.fade2{animation:fadeIn 2s;}
+.fade3{animation:fadeIn 3s;}
+.fade4{animation:fadeIn 4s;}
+.fade5{animation:fadeIn 5s;}
+.fade6{animation:fadeIn 6s;}
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+.links a{
+background:gold;
+color:black;
+padding:10px 20px;
+margin:8px;
+border-radius:6px;
+text-decoration:none;
+}
+
+.home-box{
+margin-top:20px;
+background:white;
+color:black;
+padding:60px;
+border-radius:10px;
+}
+
+/* ABOUT */
+.about-container{
+display:flex;
+gap:30px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.profile-img{
+width:280px;
+height:280px;
+border-radius:40%;
+object-fit:cover;
+border:4px solid gold;
+}
+
+.about-right{
+max-width:550px;
+text-align:left;
+line-height:1.8;
+}
+
+.skill{
+margin:10px 0;
+text-align:left;
+}
+
+.bar{
+background:#333;
+height:12px;
+border-radius:10px;
+overflow:hidden;
+}
+
+.bar div{
+height:12px;
+background:gold;
+animation:load 2s ease forwards;
+}
+
+@keyframes load{
+from{width:0;}
+}
+
+/* PROJECTS */
+.project-grid{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.project-card{
+background:white;
+color:black;
+width:320px;
+padding:15px;
+border-radius:11px;
+transition:.4s;
+}
+
+.project-card:hover{
+transform:translateY(-8px);
+}
+
+.project-img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:6px;
+margin-bottom:10px;
+}
+
+
+
+/* Resume */
+.resume-btn{
+background:gold;
+color:black;
+padding:12px 25px;
+border-radius:6px;
+text-decoration:none;
+}
+.cert-card{
+background:white;
+color:black;
+width: 350px;
+padding:10px;
+border-radius:8px;
+text-align:center;
+}
+
+.cert-card img{
+width:330PX;
+object-fit:cover;
+border-radius:6px;
+margin-bottom:8px;
+}
+
+
+/* Footer */
+footer{
+background:#111;
+padding:20px;
+margin-top:40px;
+}
